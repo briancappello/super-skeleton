@@ -1,3 +1,5 @@
+@use "../base" as base;
+
 // Media Queries
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
@@ -7,16 +9,16 @@
 // there.
 
 // Larger than mobile
-@media (#{$bp-larger-than-mobile}) {}
+@media (#{base.$bp-larger-than-mobile}) {}
 
 // Larger than phablet (also point when grid becomes active)
-@media (#{$bp-larger-than-phablet}) {}
+@media (#{base.$bp-larger-than-phablet}) {}
 
 // Larger than tablet
-@media (#{$bp-larger-than-tablet}) {}
+@media (#{base.$bp-larger-than-tablet}) {}
 
 // Larger than desktop
-@media (#{$bp-larger-than-desktop}) {}
+@media (#{base.$bp-larger-than-desktop}) {}
 
 // Larger than Desktop HD
-@media (#{$bp-larger-than-desktophd}) {}
+@media (#{base.$bp-larger-than-desktophd}) {}

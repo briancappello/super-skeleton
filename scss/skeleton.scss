@@ -9,26 +9,22 @@
 */
 
 /* Normalize */
-@import "~normalize.css";
+@forward "normalize.css/normalize.css";
+
+/* Base files. */
+@forward "base";
+
+/* Modules */
+@forward "modules/navigation";
+@forward "modules/grid";
+@forward "modules/buttons";
+@forward "modules/forms";
+@forward "modules/lists";
+@forward "modules/code";
+@forward "modules/tables";
+@forward "modules/spacing";
+@forward "modules/header";
+@forward "modules/media-queries";
 
 /* Font */
 @import url('https://fonts.googleapis.com/css?family=Lato:400,700|Raleway:400,400i');
-
-/* Base files. */
-@import "base/variables";
-@import "base/functions";
-@import "base/base-styles";
-@import "base/utils";
-@import "base/typography";
-
-/* Modules */
-@import "modules/navigation";
-@import "modules/grid";
-@import "modules/buttons";
-@import "modules/forms";
-@import "modules/lists";
-@import "modules/code";
-@import "modules/tables";
-@import "modules/spacing";
-@import "modules/header";
-@import "modules/media-queries";

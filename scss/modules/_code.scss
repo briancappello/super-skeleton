@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "../base" as base;
+
 // Code
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
@@ -5,9 +8,9 @@ code {
   padding: .2rem .5rem;
   margin: 0 .2rem;
   font-size: 90%;
-  background: lighten($light-grey, 10%);
-  border: 1px solid $light-grey;
-  border-radius: $border-radius;
+  background: color.adjust(base.$light-grey, $lightness: 10%);
+  border: 1px solid base.$light-grey;
+  border-radius: base.$border-radius;
 }
 
 pre > code {
@@ -22,11 +25,11 @@ pre > code {
 
 blockquote {
   padding: 1rem;
-  border-left: 2px solid $primary-color;
+  border-left: 2px solid base.$primary-color;
 
   cite {
     display: block;
-    color: lighten($font-color, 20%);
+    color: color.adjust(base.$font-color, $lightness: 20%);
     &:before {
       content: '\2014';  // css equivalent of &mdash;
       padding-right: 2px;

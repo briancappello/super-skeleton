@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "../base" as base;
+
 // Forms
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
@@ -5,18 +8,18 @@ textarea,
 select {
   padding: 6px 10px; // The 6px vertically centers text on FF, ignored by Webkit
   background-color: #fff;
-  border: 1px solid lighten($border-color, 8.8%);
-  border-radius: $border-radius;
+  border: 1px solid color.adjust(base.$border-color, $lightness: 8.8%);
+  border-radius: base.$border-radius;
   box-shadow: none;
 
   &:focus {
-    border: 1px solid $primary-color;
+    border: 1px solid base.$primary-color;
     outline: 0;
   }
 }
 
 select {
-  height: $button-height;
+  height: base.$button-height;
 }
 
 textarea {
@@ -42,12 +45,12 @@ input {
     height: 38px;
     padding: 6px 10px; // The 6px vertically centers text on FF, ignored by Webkit
     background-color: #fff;
-    border: 1px solid lighten($border-color, 8.8%);
-    border-radius: $border-radius;
+    border: 1px solid color.adjust(base.$border-color, $lightness: 8.8%);
+    border-radius: base.$border-radius;
     box-shadow: none;
 
     &:focus {
-      border: 1px solid $primary-color;
+      border: 1px solid base.$primary-color;
       outline: 0;
     }
   }
@@ -89,8 +92,8 @@ label.required:after {
 }
 
 form.horizontal {
-  height: $button-height;
-  line-height: $button-height;
+  height: base.$button-height;
+  line-height: base.$button-height;
 
   label {
     display: inline-block;
@@ -105,29 +108,29 @@ form.horizontal {
 }
 
 .error {
-  color: $error-color;
+  color: base.$error-color;
 
   input,
   textarea,
   select {
-    color: $error-color;
-    border-color: $error-color;
+    color: base.$error-color;
+    border-color: base.$error-color;
     &:focus {
-      border: 2px solid $error-color;
+      border: 2px solid base.$error-color;
     }
   }
   ::-webkit-input-placeholder {
-    color: $light-error-color;
+    color: base.$light-error-color;
   }
   :-moz-placeholder {
-    color: $light-error-color;
+    color: base.$light-error-color;
     opacity: 1;
   }
   ::-moz-placeholder {
-    color: $light-error-color;
+    color: base.$light-error-color;
     opacity: 1;
   }
   :-ms-input-placeholder {
-    color: $light-error-color;
+    color: base.$light-error-color;
   }
 }

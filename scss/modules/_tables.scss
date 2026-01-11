@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "../base" as base;
+
 // Tables
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
@@ -8,15 +11,15 @@ table {
   td {
     padding: 10px;
     text-align: left;
-    border-bottom: 1px solid $light-grey;
+    border-bottom: 1px solid base.$light-grey;
   }
 
   tbody tr {
     &:nth-child(2n+2) {
-      background-color: lighten($light-grey, 10%);
+      background-color: color.adjust(base.$light-grey, $lightness: 10%);
     }
     &:hover {
-      background-color: lighten($light-grey, 5%);
+      background-color: color.adjust(base.$light-grey, $lightness: 5%);
     }
   }
 }

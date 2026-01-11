@@ -1,8 +1,25 @@
+@use "sass:color";
+@use "variables" as vars;
+
 // Base Styles
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 // NOTE
 // html is set to 62.5% so that all the REM measurements throughout Skeleton
 // are based on 10px sizing. So basically 1.5rem = 15px :)
+
+:root {
+  --primary-color: #{vars.$primary-color};
+  --success-color: #{vars.$success-color};
+  --error-color: #{vars.$error-color};
+  --link-color: #{vars.$link-color};
+  --font-color: #{vars.$font-color};
+  --border-color: #{vars.$border-color};
+  --light-grey: #{vars.$light-grey};
+  --dark-grey: #{vars.$dark-grey};
+  --border-radius: #{vars.$border-radius};
+  --font-family: #{vars.$font-family};
+  --heading-font-family: #{vars.$heading-font-family};
+}
 
 html {
   font-size: 62.5%;
@@ -16,18 +33,18 @@ body {
   font-size: 1.5em; // currently ems cause chrome bug misinterpreting rems on body element
   line-height: 1.5;
   font-weight: 400;
-  font-family: $font-family;
-  color: $font-color;
+  font-family: var(--font-family);
+  color: var(--font-color);
 }
 
 // Links
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
 a {
-  color: $link-color;
+  color: var(--link-color);
   text-decoration: none;
-  :hover {
-    color: darken($link-color, 5%);
+  &:hover {
+    color: color.adjust(vars.$link-color, $lightness: -5%);
     text-decoration: underline;
   }
 }
@@ -39,5 +56,5 @@ hr {
   margin-top: 3rem;
   margin-bottom: 3.5rem;
   border-width: 0;
-  border-top: 1px solid $light-grey;
+  border-top: 1px solid var(--light-grey);
 }

@@ -1,3 +1,6 @@
+@use "sass:math";
+@use "sass:color";
+
 // Variables
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
@@ -13,12 +16,12 @@ $light-grey:                #e1e1e1 !default;
 $dark-grey:                 #333 !default;
 $primary-color:             #33c3f0 !default;
 $success-color:             #28a745 !default;
-$secondary-color:           lighten($dark-grey, 13.5%) !default;
+$secondary-color:           color.adjust($dark-grey, $lightness: 13.5%) !default;
 $border-color:              #bbb !default;
 $link-color:                #1eaedb !default;
 $font-color:                #222 !default;
-$error-color: #ff0033;
-$light-error-color: lighten($error-color, 20%);
+$error-color: #ff0033 !default;
+$light-error-color: color.adjust($error-color, $lightness: 20%) !default;
 
 // Typography
 $heading-font-family: "Lato", Arial, sans-serif !default;
@@ -29,7 +32,7 @@ $container-max-width: 1200px !default;
 $container-width-larger-than-mobile: 95% !default;
 $container-width-larger-than-phablet: 90% !default;
 $total-columns: 12 !default;
-$column-width: 100 / $total-columns !default;
+$column-width: math.div(100, $total-columns) !default;
 $column-margin: 1% !default; // space between columns
 
 // Misc
@@ -42,7 +45,7 @@ $navbar-bg-color: #ff0 !default;
 
 $navbar-brand-color: #000 !default;
 $navbar-brand-tld-color: #555 !default;
-$navbar-brand-font-size: $navbar-height/2 !default;
+$navbar-brand-font-size: math.div($navbar-height, 2) !default;
 $navbar-brand-padding-top: 0px !default;
 
 $navbar-menu-font-size: 15px !default;

@@ -1,4 +1,5 @@
 node_modules
-css
+dist
 .sass-cache
-bower_components
+.DS_Store
+.idea

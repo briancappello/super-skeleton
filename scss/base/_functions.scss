@@ -1,17 +1,10 @@
-/*
-* Skeleton V2.0.4
-* Copyright 2014, Dave Gamache
-* www.getskeleton.com
-* Free to use under the MIT license.
-* http://www.opensource.org/licenses/mit-license.php
-* 12/9/2014
-* Sass Version by Seth Coelen https://github.com/whatsnewsaes
-*/
+@use "sass:math";
+@use "variables" as vars;
 
 @function grid-column-width($n) {
-  @return $column-width * $n - ($column-margin*($total-columns - $n)/$total-columns);
+  @return vars.$column-width * $n - math.div(vars.$column-margin * (vars.$total-columns - $n), vars.$total-columns);
 }
 
 @function grid-offset-length($n) {
-  @return grid-column-width($n) + $column-margin;
+  @return grid-column-width($n) + vars.$column-margin;
 }

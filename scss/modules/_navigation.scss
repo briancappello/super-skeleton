@@ -1,11 +1,14 @@
+@use "sass:math";
+@use "../base" as base;
+
 // Navigation
 // ------------------------------------------
 
 nav {
-  height: $navbar-height + 1;
-  line-height: $navbar-height;
+  height: base.$navbar-height + 1;
+  line-height: base.$navbar-height;
 
-  background: $navbar-bg-color;
+  background: base.$navbar-bg-color;
 
   .brand,
   .menu {
@@ -19,16 +22,16 @@ nav {
   .brand,
   a.brand {
     margin-right: 20px;
-    padding-top: $navbar-brand-padding-top;
-    font-size: $navbar-brand-font-size;
+    padding-top: base.$navbar-brand-padding-top;
+    font-size: base.$navbar-brand-font-size;
 
-    color: $navbar-brand-color;
+    color: base.$navbar-brand-color;
     font-weight: bold;
     text-decoration: none;
 
     .tld {
       font-weight: normal;
-      color: $navbar-brand-tld-color;
+      color: base.$navbar-brand-tld-color;
     }
 
     :hover {
@@ -37,18 +40,18 @@ nav {
   }
 
   .menu a {
-    padding: $navbar-menu-padding-top 10px 0 10px;
+    padding: base.$navbar-menu-padding-top 10px 0 10px;
     white-space: nowrap;
     display: inline-block;
 
     text-transform: uppercase;
     text-decoration: none;
 
-    color: $navbar-menu-link-color;
+    color: base.$navbar-menu-link-color;
 
-    font-size: $navbar-menu-font-size;
+    font-size: base.$navbar-menu-font-size;
     &::first-letter {
-      font-size: $navbar-menu-font-size + 2;
+      font-size: base.$navbar-menu-font-size + 2;
       line-height: 48px;
     }
 
@@ -57,14 +60,14 @@ nav {
     }
 
     &:hover {
-      color: $navbar-menu-link-hover-color;
-      background-color: $navbar-menu-link-hover-bg-color;
+      color: base.$navbar-menu-link-hover-color;
+      background-color: base.$navbar-menu-link-hover-bg-color;
       transition: .5s;
     }
   }
 
   &.padded {
-    padding: 0 $navbar-height/3;
+    padding: 0 math.div(base.$navbar-height, 3);
   }
 }
 

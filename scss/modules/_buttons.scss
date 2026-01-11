@@ -1,3 +1,6 @@
+@use "sass:color";
+@use "../base" as base;
+
 // Buttons
 //––––––––––––––––––––––––––––––––––––––––––––––––––
 
@@ -5,52 +8,52 @@
 .button,
 button {
   display: inline-block;
-  height: $button-height;
+  height: base.$button-height;
   padding: 0 30px;
-  color: $secondary-color;
+  color: base.$secondary-color;
   text-align: center;
-  font-size: $button-font-size;
+  font-size: base.$button-font-size;
   font-weight: bold;
   letter-spacing: .1rem;
   text-transform: uppercase;
   text-decoration: none;
   white-space: nowrap;
   background-color: transparent;
-  border-radius: $border-radius;
-  border: 1px solid $border-color;
+  border-radius: base.$border-radius;
+  border: 1px solid base.$border-color;
   cursor: pointer;
 
   &:hover,
   &:focus {
-    color: $dark-grey;
-    border-color: lighten($dark-grey, 33.3%);
+    color: base.$dark-grey;
+    border-color: color.adjust(base.$dark-grey, $lightness: 33.3%);
     outline: 0;
   }
 
   &.btn-primary,
   &.button-primary {
     color: #fff;
-    background-color: $primary-color;
-    border-color: $primary-color;
+    background-color: base.$primary-color;
+    border-color: base.$primary-color;
 
     &:hover,
     &:focus {
       color: #fff;
-      background-color: $link-color;
-      border-color: $link-color;
+      background-color: base.$link-color;
+      border-color: base.$link-color;
     }
 
     &:disabled {
-      background-color: lighten($primary-color, 15%);
-      border-color: lighten($primary-color, 15%);
+      background-color: color.adjust(base.$primary-color, $lightness: 15%);
+      border-color: color.adjust(base.$primary-color, $lightness: 15%);
     }
   }
 
   &.btn-success,
   &.button-success {
     color: #fff;
-    background-color: $success-color;
-    border-color: $success-color;
+    background-color: base.$success-color;
+    border-color: base.$success-color;
   }
 
   &:disabled {
@@ -63,39 +66,39 @@ input {
   &[type="reset"],
   &[type="button"] {
     display: inline-block;
-    height: $button-height;
+    height: base.$button-height;
     padding: 0 30px;
-    color: $secondary-color;
+    color: base.$secondary-color;
     text-align: center;
-    font-size: $button-font-size;
+    font-size: base.$button-font-size;
     font-weight: bold;
-    line-height: $button-height;
+    line-height: base.$button-height;
     letter-spacing: .1rem;
     text-transform: uppercase;
     text-decoration: none;
     white-space: nowrap;
     background-color: transparent;
-    border-radius: $border-radius;
-    border: 1px solid $border-color;
+    border-radius: base.$border-radius;
+    border: 1px solid base.$border-color;
     cursor: pointer;
 
     &:hover,
     &:focus {
-      color: $dark-grey;
-      border-color: lighten($dark-grey, 33.3%);
+      color: base.$dark-grey;
+      border-color: color.adjust(base.$dark-grey, $lightness: 33.3%);
       outline: 0;
     }
 
     &.button-primary {
       color: #fff;
-      background-color: $primary-color;
-      border-color: $primary-color;
+      background-color: base.$primary-color;
+      border-color: base.$primary-color;
 
       &:hover,
       &:focus {
         color: #fff;
-        background-color: $link-color;
-        border-color: $link-color;
+        background-color: base.$link-color;
+        border-color: base.$link-color;
       }
     }
   }

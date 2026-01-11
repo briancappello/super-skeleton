@@ -1,4 +1,4 @@
-@import 'variables';
+@use "../base" as base;
 
 .page-header-wrap {
     padding-top: 3rem;
@@ -22,7 +22,7 @@
         letter-spacing: -.1rem;
 
         font-weight: bold;
-        font-family: $heading-font-family;
+        font-family: base.$heading-font-family;
     }
     .subtitle {
         font-size: 3.0rem;
